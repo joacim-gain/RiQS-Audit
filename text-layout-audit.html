@@ -66,8 +66,15 @@ h2[id]{scroll-margin-top:16px}
 @media(max-width:900px){.layout{grid-template-columns:1fr}.side{position:static;height:auto;border-right:0;border-bottom:1px solid #e5e9ed}}
 @media print{.side{display:none}.layout{display:block}}
 </style>
-</head>
-<body><a href="./" style="position:fixed;top:14px;right:16px;z-index:50;font:600 13px/20px Figtree,system-ui,sans-serif;color:#1d8062;background:#fff;border:1px solid #1d8062;border-radius:999px;padding:6px 14px;text-decoration:none;box-shadow:0 2px 8px rgba(0,0,0,.08)">← All reports</a><div class="layout"><aside class="side"><div class="lbl">Contents</div><nav><a href="#results">1. Results at a glance</a><a href="#method">2. How the rules were applied</a><a href="#type">3. Typography</a><a href="#contrast">4. Contrast</a><a href="#guide">5. Guide</a><a href="#todo">6. To-Do</a><a href="#training">7. Training</a><a href="#monitor">8. Monitor</a><a href="#conflicts">9. Conflicts and open questions</a></nav></aside><div class="maincol">
+<style>
+.side .home{display:flex;align-items:center;gap:6px;font:600 14px/20px Figtree,system-ui,sans-serif;color:#1d8062;text-decoration:none;padding:8px 10px;margin:0 0 16px;border:1px solid #1d8062;border-radius:8px;background:#fff}
+.side .home:hover,.side .home:focus-visible{background:#effaf5}
+.side .reports{margin:0 0 20px;padding:0 0 16px;border-bottom:1px solid #e5e9ed}
+.side .reports a{display:block;font:500 14px/20px Figtree,system-ui,sans-serif;color:#637381;text-decoration:none;padding:7px 10px;border-radius:8px}
+.side .reports a:hover{background:#f4f6f8;color:#212b36}
+.side .reports a[aria-current="page"]{color:#212b36;font-weight:600;background:#f4f6f8}
+</style></head>
+<body><div class="layout"><aside class="side"><a class="home" href="./">← All reports</a><div class="lbl">Reports</div><div class="reports" role="navigation" aria-label="Reports"><a href="system-audit.html">System audit</a><a href="text-layout-audit.html" aria-current="page">Text and layout audit</a><a href="ux-improvements.html">UX improvement list</a></div><div class="lbl">Contents</div><nav><a href="#results">1. Results at a glance</a><a href="#method">2. How the rules were applied</a><a href="#type">3. Typography</a><a href="#contrast">4. Contrast</a><a href="#guide">5. Guide</a><a href="#todo">6. To-Do</a><a href="#training">7. Training</a><a href="#monitor">8. Monitor</a><a href="#conflicts">9. Conflicts and open questions</a></nav></aside><div class="maincol">
 <div class="wrap">
 
 <h1>RiQS text & layout audit</h1>

@@ -54,9 +54,16 @@ ul.tight{margin:6px 0 12px;padding-left:20px}ul.tight li{margin:3px 0}
 code{font-size:13px;background:#f4f6f8;padding:1px 5px;border-radius:4px}
 @media(max-width:900px){.pair,.kpis{grid-template-columns:1fr}.layout{grid-template-columns:1fr}.side{position:static;height:auto;border-right:0;border-bottom:1px solid var(--line)}}
 </style>
-</head>
-<body><a href="./" style="position:fixed;top:14px;right:16px;z-index:50;font:600 13px/20px Figtree,system-ui,sans-serif;color:#1d8062;background:#fff;border:1px solid #1d8062;border-radius:999px;padding:6px 14px;text-decoration:none;box-shadow:0 2px 8px rgba(0,0,0,.08)">← All reports</a><div class="layout">
-<aside class="side"><div class="lbl">Contents</div><nav><a href="#rules">1. Who decides what</a><a href="#coverage">2. Coverage</a><a href="#foundation">3. Foundation: type</a><a href="#colour">4. Foundation: colour and contrast</a><a href="#components">5. Duplicate and drifting components</a><a href="#dates">6. Dates and the date picker</a><a href="#shell">7. Shell, navigation and naming</a><a href="#modules">8. Module comparisons</a><a href="#content">9. Wording and data bugs</a><a href="#figma">10. Figma updates (phase 1)</a><a href="#plan">11. Action plan (from the ground up)</a><a href="#gaps">12. Not covered yet</a></nav></aside>
+<style>
+.side .home{display:flex;align-items:center;gap:6px;font:600 14px/20px Figtree,system-ui,sans-serif;color:#1d8062;text-decoration:none;padding:8px 10px;margin:0 0 16px;border:1px solid #1d8062;border-radius:8px;background:#fff}
+.side .home:hover,.side .home:focus-visible{background:#effaf5}
+.side .reports{margin:0 0 20px;padding:0 0 16px;border-bottom:1px solid #e5e9ed}
+.side .reports a{display:block;font:500 14px/20px Figtree,system-ui,sans-serif;color:#637381;text-decoration:none;padding:7px 10px;border-radius:8px}
+.side .reports a:hover{background:#f4f6f8;color:#212b36}
+.side .reports a[aria-current="page"]{color:#212b36;font-weight:600;background:#f4f6f8}
+</style></head>
+<body><div class="layout">
+<aside class="side"><a class="home" href="./">← All reports</a><div class="lbl">Reports</div><div class="reports" role="navigation" aria-label="Reports"><a href="system-audit.html" aria-current="page">System audit</a><a href="text-layout-audit.html">Text and layout audit</a><a href="ux-improvements.html">UX improvement list</a></div><div class="lbl">Contents</div><nav><a href="#rules">1. Who decides what</a><a href="#coverage">2. Coverage</a><a href="#foundation">3. Foundation: type</a><a href="#colour">4. Foundation: colour and contrast</a><a href="#components">5. Duplicate and drifting components</a><a href="#dates">6. Dates and the date picker</a><a href="#shell">7. Shell, navigation and naming</a><a href="#modules">8. Module comparisons</a><a href="#content">9. Wording and data bugs</a><a href="#figma">10. Figma updates (phase 1)</a><a href="#plan">11. Action plan (from the ground up)</a><a href="#gaps">12. Not covered yet</a></nav></aside>
 <main class="wrap">
 
 <h1>RiQS system audit</h1>
