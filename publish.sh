@@ -8,5 +8,7 @@ BACK='<a href="./" style="position:fixed;top:14px;right:16px;z-index:50;font:600
 for pair in "RiQS-system-audit.html:system-audit.html" "RiQS-text-layout-audit.html:text-layout-audit.html" "RiQS-UX-improvements.html:ux-improvements.html"; do
   python3 -c 'import sys;s=open(sys.argv[1]).read();b=sys.argv[3];i=s.index("<body");j=s.index(">",i)+1;open(sys.argv[2],"w").write(s[:j]+b+s[j:])' "$SRC/${pair%%:*}" "${pair#*:}" "$BACK"
 done
+python3 add_sidenav.py text-layout text-layout-audit.html
+python3 add_sidenav.py ux ux-improvements.html
 touch .nojekyll
 if [ -d .git ]; then git add -A && (git diff --cached --quiet || git commit -qm "${1:-Update reports}") && git push -q origin main; fi

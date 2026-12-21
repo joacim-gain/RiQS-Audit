@@ -52,9 +52,22 @@
   .note{border-left:3px solid var(--phi);background:#fffbeb;padding:12px 16px;border-radius:0 8px 8px 0;font-size:14px;margin:12px 0}
   .toc a{color:var(--brand-600);text-decoration:none;margin-right:16px;font-weight:500}
   @media (max-width:900px){.grid2,.schem{grid-template-columns:1fr}}
+
+/* side nav: same as the system audit */
+.layout{display:grid;grid-template-columns:260px minmax(0,1fr);max-width:1560px;margin:0 auto}
+.side{position:sticky;top:0;align-self:start;height:100vh;overflow-y:auto;padding:40px 16px 40px 24px;border-right:1px solid #e5e9ed;background:#fff;box-sizing:border-box}
+.side .lbl{font-family:Figtree,system-ui,sans-serif;font-size:12px;font-weight:600;color:#637381;text-transform:uppercase;letter-spacing:.04em;margin:0 0 10px 10px}
+.side nav a{display:block;font-family:Figtree,system-ui,sans-serif;font-size:14px;line-height:20px;color:#637381;text-decoration:none;padding:7px 10px;border-radius:8px;border-left:3px solid transparent;margin:0}
+.side nav a:hover{background:#f4f6f8;color:#212b36}
+.side nav a.on{color:#1d8062;background:#effaf5;border-left-color:#1d8062;font-weight:600}
+.maincol{min-width:0}
+html{scroll-behavior:smooth}
+h2[id]{scroll-margin-top:16px}
+@media(max-width:900px){.layout{grid-template-columns:1fr}.side{position:static;height:auto;border-right:0;border-bottom:1px solid #e5e9ed}}
+@media print{.side{display:none}.layout{display:block}}
 </style>
 </head>
-<body><a href="./" style="position:fixed;top:14px;right:16px;z-index:50;font:600 13px/20px Figtree,system-ui,sans-serif;color:#1d8062;background:#fff;border:1px solid #1d8062;border-radius:999px;padding:6px 14px;text-decoration:none;box-shadow:0 2px 8px rgba(0,0,0,.08)">← All reports</a>
+<body><a href="./" style="position:fixed;top:14px;right:16px;z-index:50;font:600 13px/20px Figtree,system-ui,sans-serif;color:#1d8062;background:#fff;border:1px solid #1d8062;border-radius:999px;padding:6px 14px;text-decoration:none;box-shadow:0 2px 8px rgba(0,0,0,.08)">← All reports</a><div class="layout"><aside class="side"><div class="lbl">Contents</div><nav><a href="#results">1. Results at a glance</a><a href="#method">2. How the rules were applied</a><a href="#type">3. Typography</a><a href="#contrast">4. Contrast</a><a href="#guide">5. Guide</a><a href="#todo">6. To-Do</a><a href="#training">7. Training</a><a href="#monitor">8. Monitor</a><a href="#conflicts">9. Conflicts and open questions</a></nav></aside><div class="maincol">
 <div class="wrap">
 
 <h1>RiQS text & layout audit</h1>
@@ -66,7 +79,6 @@
   <span class="tag no">Not yet checked: live riqs and praxismonitor (waiting for sign-in)</span>
   <span class="tag">15 Dec 2026</span>
 </div>
-<p class="toc" style="margin-top:20px"><a href="#results">Results</a><a href="#method">How the rules were applied</a><a href="#type">Typography</a><a href="#contrast">Contrast</a><a href="#guide">Guide</a><a href="#todo">To-Do</a><a href="#training">Training</a><a href="#monitor">Monitor</a><a href="#conflicts">Conflicts</a></p>
 
 <!-- RESULTS -->
 <h2 id="results">Results at a glance</h2>
@@ -324,6 +336,14 @@ document.getElementById('screens').innerHTML = html;
 document.querySelectorAll('.toggle input').forEach(cb=>cb.addEventListener('change',e=>{
   document.querySelector(`#${cb.dataset.t} .${cb.dataset.g}`).style.display = cb.checked?'':'none';
 }));
+</script>
+</div></div>
+<script>
+(function(){
+const L=[...document.querySelectorAll('.side nav a')];
+const on=()=>{let i=0;L.forEach((a,k)=>{const s=document.getElementById(a.getAttribute('href').slice(1));if(s&&s.getBoundingClientRect().top<120)i=k});L.forEach((a,k)=>a.classList.toggle('on',k===i))};
+addEventListener('scroll',on,{passive:true});addEventListener('load',on);on();
+})();
 </script>
 </body>
 </html>
