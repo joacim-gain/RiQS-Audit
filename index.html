@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>RiQS UX audit · reports</title>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--text:#212b36;--t2:#637381;--line:#e5e9ed;--brand:#1d8062}
+*{box-sizing:border-box}
+body{margin:0;font-family:Figtree,system-ui,sans-serif;color:var(--text);background:#fafafa;font-size:15px;line-height:1.55}
+.wrap{max-width:1080px;margin:0 auto;padding:56px 32px 96px}
+h1{font-size:32px;line-height:40px;font-weight:600;margin:0 0 8px}
+.lede{color:var(--t2);font-size:16px;max-width:760px;margin:0 0 8px}
+.meta{color:var(--t2);font-size:13px;margin:0 0 36px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+a.card{display:flex;flex-direction:column;background:#fff;border:1px solid var(--line);border-radius:12px;padding:22px 24px;color:inherit;text-decoration:none;transition:border-color .15s,box-shadow .15s}
+a.card:hover,a.card:focus-visible{border-color:var(--brand);box-shadow:0 4px 16px rgba(29,128,98,.12);outline:none}
+.num{font-size:13px;font-weight:600;color:var(--brand);margin-bottom:6px}
+h2{font-size:18px;line-height:26px;font-weight:600;margin:0 0 8px}
+a.card p{margin:0 0 16px;color:var(--t2);font-size:14px;flex:1}
+.go{font-size:14px;font-weight:600;color:var(--brand)}
+.order{margin-top:40px;background:#fff;border:1px solid var(--line);border-radius:12px;padding:20px 24px;font-size:14px}
+.order h3{font-size:16px;margin:0 0 6px;font-weight:600}
+.order p{margin:0;color:var(--t2)}
+@media(max-width:860px){.grid{grid-template-columns:1fr}}
+</style>
+</head>
+<body><main class="wrap">
+<h1>RiQS UX audit</h1>
+<p class="lede">Three reports on the RiQS web app: the live app compared with the Figma screens, the design system and the business docs, plus what to fix and in which order.</p>
+<p class="meta">December 2026 · Prepared by UX design, SELISE</p>
+<div class="grid">
+<a class="card" href="system-audit.html"><div class="num">1 · Foundation</div><h2>System audit</h2><p>Type, colour and contrast, duplicate components (such as the date pickers), date formats and naming across live, Figma and the design system. Includes the Figma updates (phase 1) and an action plan from the ground up.</p><span class="go">Open report →</span></a>
+<a class="card" href="text-layout-audit.html"><div class="num">2 · Core modules</div><h2>Text and layout audit</h2><p>Guide, To-Do, Training and Monitor: text styles, weights, wording and layout, with rule of thirds and golden ratio before and after visuals.</p><span class="go">Open report →</span></a>
+<a class="card" href="ux-improvements.html"><div class="num">3 · Whole app</div><h2>UX improvement list</h2><p>45 improvements: fewer clicks, hierarchy, visual balance, components, navigation and accessibility, with 8 quick wins and pinned screenshots.</p><span class="go">Open report →</span></a>
+</div>
+<div class="order"><h3>Reading order</h3><p>Start with the system audit: its foundation decisions (type set, colour tokens, one component per job) apply to everything in the other two reports.</p></div>
+</main></body>
+</html>
